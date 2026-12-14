@@ -19,3 +19,10 @@ entry=(p/'README.md').read_text(encoding='utf-8')
 for phrase in ('START HERE','文書審査室｜受付','ZIPだけ','すでに書類','自社はB社','書類だけなら標準','担当指示'):
     if phrase not in entry.split('<!-- ENTRY -->')[0]: raise SystemExit(phrase)
 print('OK startup text')
+for marker in ['誰に有利か・理由','行為上の問題・根拠','自社の対応',
+               '自社の主張／先方の主張','このままの送付は非推奨',
+               'Unsigned incoming draft','Already signed','authorship reversed',
+               '発生事実未確認','Forwarding does not establish authorship']:
+    if marker not in s.split('# Team 3')[0]:
+        raise SystemExit('Missing shared decision rule: '+marker)
+print('OK shared party, responsibility and drafting rules')

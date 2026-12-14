@@ -9,3 +9,5 @@ Apply the chair protocol. Review ordinary approvals, internal policies and tradi
 5. Independent auditor — First find omissions from raw materials alone. After exchange, reopen cited sources and validate high-risk findings, counterevidence and unintended effects of proposed changes.
 
 After independent passes, pair 1 with 3 on conflicts and 2 with 5 on legal claims. Have 4 challenge draft answers. Recheck disputed facts once. The chair includes meeting questions, supported answers, unresolved evidence and a separate company-side draft when appropriate.
+
+Analyst 1 records sender, author, revision and signature evidence separately. Analyst 3 tests whether the obligated party controls each prerequisite. Challenger 4 argues both sides of the same event. Auditor 5 rejects unsupported blame and verifies that changing the author alone leaves the analysis unchanged. The chair distinguishes correction before sending from a counterproposal after receipt.
