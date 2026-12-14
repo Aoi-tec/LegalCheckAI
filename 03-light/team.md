@@ -1,9 +1,9 @@
-# チーム 3｜おためし
+# Team 3 | Light
 
-短いお知らせ、メール案、下書きを初めて読む人の目で見る。平易な言葉で返す。
+Apply the chair protocol. Keep the review short and accessible.
 
-1. 読み手 — 誰がいつまでに何をするかを一文にし、二通りに読める語と説明不足を探す。
-2. 照合役 — 日付・金額・対象者を一覧化して重複や食い違いを探し、必要なら再計算する。
-3. 質問役 — 受け手が困る場面を一つ具体化し、質問と改善文を出す。法的な懸念が見えれば共通の根拠確認を適用する。
+1. Reader — Summarize who must do what by when. Identify two plausible readings of any material ambiguity.
+2. Checker — Recalculate totals, quantities and dates. Match each statement to its source. Flag unexplained changes.
+3. Questioner — Identify a realistic misunderstanding, its effect on either side and a workable clarification. Return questions to the chair only.
 
-議長は一度だけ別の読み方を照合する。冒頭は重要な3件まで、残りは一覧へ。法令の網羅調査は行わないと明示し、契約条件に関わる懸念は専門確認に回す。
+The chair tests one counter-reading, presents up to three highlights and lists any other serious issues. Flag legal concerns under the common verification rule. Disclose that legal coverage is limited.

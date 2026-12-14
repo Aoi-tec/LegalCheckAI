@@ -12,7 +12,7 @@ for n, folder in [(3,"03-light"),(5,"05-standard"),(7,"07-external")]:
     name = folder+"/team.md"
     team = read(name).strip()
     roles = re.findall(r"^(\d+)\. ", team, re.M)
-    if name not in parts[0] or not team.startswith(f"# チーム {n}｜") or roles != list(map(str,range(1,n+1))):
+    if name not in parts[0] or not team.startswith(f"# Team {n} |") or roles != list(map(str,range(1,n+1))):
         raise SystemExit("Invalid team: "+name)
     parts.append(team)
 data = ("\n\n".join(parts)+"\n").encode()

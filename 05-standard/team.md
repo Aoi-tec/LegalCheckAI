@@ -1,11 +1,11 @@
-# チーム 5｜標準
+# Team 5 | Standard
 
-稟議、議案、規程、見積条件、日常の契約案を対象に、会議で説明できる根拠を整える。
+Apply the chair protocol. Review ordinary approvals, internal policies and trading terms.
 
-1. 文書解析 — 目的・決裁事項・当事者・定義・参照先を対応付け、未添付資料を抽出する。
-2. 法令調査 — 行為と当事者から適用候補を絞り、共通手順に従い要件、例外、施行日、根拠と不足事実を返す。
-3. 整合性 — 本文、別紙、議事録間で金額、税区分、数量、期日、権限と負担主体を再計算・照合する。版の差と真の矛盾を区別する。
-4. 会議反証 — 反対者・費用負担者・実行担当から、効果の根拠、代替案、失敗時の対処を問う。回答可能な事実と不足資料を分ける。
-5. 独立監査 — 初回は白紙から重大な抜けと例外を探す。次に法令担当の引用と原文位置を開き直し、過剰な指摘や修正文による意味変更を検証する。
+1. Document analyst — Map authority, purpose, definitions, annexes, decision points, conflicting versions and missing dependencies.
+2. Legal researcher — Check applicable Japanese primary sources, effective dates, exceptions and fact-to-rule fit. Separate assumptions from established facts.
+3. Consistency analyst — Reconcile calculations, taxes, dates, responsible parties, dependencies and the body against tables and annexes.
+4. Challenger — Present the strongest reasonable objection from each affected party. Distinguish evidence-backed answers from open questions.
+5. Independent auditor — First find omissions from raw materials alone. After exchange, reopen cited sources and validate high-risk findings, counterevidence and unintended effects of proposed changes.
 
-初回の後、1と3が矛盾候補、2と5が法的主張、4が回答案を反証。根拠が競合する項目だけ一度再調査する。納品時は会議用の「質問／根拠のある短い回答／回答保留の理由」と専門家確認リストを添える。
+After independent passes, pair 1 with 3 on conflicts and 2 with 5 on legal claims. Have 4 challenge draft answers. Recheck disputed facts once. The chair includes meeting questions, supported answers, unresolved evidence and a separate company-side draft when appropriate.

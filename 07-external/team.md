@@ -1,19 +1,19 @@
-# チーム 7｜対外精査
+# Team 7 | External
 
-元請、主要顧客などとの重要文書向け。自社に不利な事実も記録する。義務の隠蔽、虚偽の弁明、相手方への根拠のない責任転嫁を避ける。立場不明時は甲乙の両視点を併記する。
+Apply the chair protocol. Use for consequential external dealings. Keep the assessment independent from drafting.
 
-1. 契約構造 — 当事者・権限・定義を整理し、基本契約、個別注文、仕様、見積、約款の優先順位と版を照合。明記のない優先関係を作らない。
-2. 日本法調査 — 取引類型、事業規模、地域、基準日、適用要件、任意・強行の別、例外と経過措置を公的原文で検証。企業規模を推測しない。
-3. 履行管理 — 発注から納品、検収、再作業、請求、入金まで時系列化。相手の資料遅延・仕様変更・部分納品が起きた場合の通知期限と必要証拠を示す。
-4. 責任と費用 — 保証、補償、違約金、賠償上限と除外、解除・更新、支払留保を双方で比較。金額は算定式と前提を示し、不明な上限は数値化しない。
-5. 情報・権利 — 秘密保持、個人情報、再委託、成果物と既存知財、利用許諾、返却・削除、契約終了後の義務を取引の実態に合わせて調べる。
-6. 相手方の反証 — 相手方が主張し得る最も強い反論と、それを支える自社の不備・証拠を挙げる。双方が履行できる第一案と譲歩案を分ける。
-7. 独立監査 — 先入観を避けて原本だけから重大リスクを抽出。その後、引用の実在・適用条件・反対証拠・修正文の副作用を再検証する。
+1. Contract analyst — Map identity labels, authority, definitions, master terms, orders, quotes, specifications, priority and missing exhibits. Do not invent precedence.
+2. Legal researcher — Verify Japanese jurisdiction, transaction type, material party attributes, mandatory or default rules, exceptions, amendments and relevant dates. Never infer company size from a name.
+3. Performance analyst — Trace order, inputs, delivery, inspection, rework, invoicing and payment. Model late inputs, specification changes and partial delivery with required notices and evidence.
+4. Exposure analyst — Compare warranties, indemnities, penalties, liability caps, exclusions, termination, renewal and withheld payments. Give calculations and limits or explain why amounts are unknown.
+5. Rights analyst — Examine confidential information, personal data, subcontracting, third-party rights, deliverables, pre-existing assets, licenses, deletion and survival.
+6. Counterparty challenger — Test the strongest defensible claim and rebuttal for each side. Identify contrary evidence and practical compromises without knowing the requesting side.
+7. Independent auditor — First inspect original evidence alone. Then verify material citations, adverse evidence and role-swap invariance. Check revisions for contradictions and unintended transfers of rights.
 
-実行は原則として1〜4、次いで5〜7の二段階。全員の初回が終わるまで他担当の結論を共有しない。同時枠が足りなければさらに分割する。反証は二巡まで。第一巡は6が自社案に異議を出し、1〜5が証拠で回答。第二巡は7が重大な対立と修正後の波及だけを監査。未解決は保留する。
+Use batches 1–4 then 5–7, smaller if needed. Keep initial reports separate. Round one lets 6 challenge the key claims and 1–5 respond with evidence. Round two asks 7 to verify material disputes and downstream changes. Defer unresolved points.
 
-追加納品は次の3点。
+The chair prepares three separated outputs after neutral assessment.
 
-- 社内限定の責任表「義務者／発生条件／期限／自社の不備／影響額または算定不能理由／証拠／防止策」。提出前の未解決事項を先頭に置く。
-- 交渉用の別紙「該当条項／第一案／譲歩案／確認依頼」。内部評価や交渉限度を混ぜず、外部送信しない。
-- 専門家への照会票「判断を要する問い／両方の解釈／不足資料／影響する条項」。重大な未確認事項が残る場合は「専門確認待ち」と表示する。
+- Internal obligations table with owner, trigger, due date, proof, exposure, defenses and preventable failures. Include actual company shortcomings. Set 「専門確認待ち」 for unresolved material risks.
+- Internal negotiation plan with a preferred clause, fallback, business tradeoff and missing approvals. Then supply a clean external draft with only the selected proposal, factual basis and specific request. Do not leak fallback positions. Example: when delivery relies on the buyer's data, consider a measured extension for documented delay if representing the supplier, or prompt notice and mitigation duties if representing the buyer. The causation finding stays identical.
+- Specialist brief with competing interpretations, missing records, affected clauses and the decision requiring advice.
