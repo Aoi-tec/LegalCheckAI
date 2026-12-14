@@ -15,3 +15,7 @@ for rule in rules:
 if re.findall(r'^# Team (\d+)',s,re.M)!=['3','5','7']: raise SystemExit('Team mismatch')
 if any(x in s for x in ['case.txt','expected.txt','架空の業務委託契約案','6万円差']): raise SystemExit('Fixture leak')
 print('OK',len(rules),'protocol markers, routing, fixture isolation')
+entry=(p/'README.md').read_text(encoding='utf-8')
+for phrase in ('START HERE','文書審査室｜受付','ZIPだけ','すでに書類','自社はB社','書類だけなら標準','担当指示'):
+    if phrase not in entry.split('<!-- ENTRY -->')[0]: raise SystemExit(phrase)
+print('OK startup text')
