@@ -1,0 +1,8 @@
+cases/
+private/
+*.pdf
+*.doc*
+*.xlsx
+.env*
+.DS_Store
+__pycache__/
