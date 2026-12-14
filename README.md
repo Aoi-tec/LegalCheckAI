@@ -1,0 +1,2 @@
+# LegalCheckAI
+AIにリーガルチェックさせるよ〜
