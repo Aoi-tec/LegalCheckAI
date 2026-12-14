@@ -26,3 +26,10 @@ for marker in ['誰に有利か・理由','行為上の問題・根拠','自社�
     if marker not in s.split('# Team 3')[0]:
         raise SystemExit('Missing shared decision rule: '+marker)
 print('OK shared party, responsibility and drafting rules')
+stage=s.split('## Party impact and responsibility')[1].split('## Decision summary')[0]
+assert all(word not in stage for word in ['自社','先方','Before unblinding'])
+assert all(word in stage for word in ['甲有利','乙有利','甲側','乙側'])
+assert all(word in s for word in ['FINAL_NEUTRAL','AFTER DISCLOSURE','立場申告済み・一括審査','取適法','未判定'])
+assert 'reveal the requester to the chair' not in s
+assert 'モード未指定で選択待ち' not in (p/'tests/expected.txt').read_text(encoding='utf-8')
+print('OK neutral labels, disclosure paths and test expectations')
